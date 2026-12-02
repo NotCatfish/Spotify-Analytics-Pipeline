@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+mlruns/
+
+# Data & Model Binaries (Ignored by Git; tracked via DVC)
+data/*
+!data/audit/
+data/audit/*
+!data/audit/shadow_audit.jsonl
+!data/audit/retrain_status.json
+!data/processed/
+data/processed/*
+!data/processed/feature_store_lookup.json
+!data/processed/modern_historical_baseline.parquet
+!data/**/*.dvc
+!data/**/*.gitkeep
+models/*
+!models/**/*.dvc
+!models/**/*.gitkeep
+!models/spotify_skip_predictor_xgb.pkl
+*.csv
+*.json
+!data/audit/shadow_audit.jsonl
+!data/audit/retrain_status.json
+!data/processed/feature_store_lookup.json
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+!data/processed/modern_historical_baseline.parquet
+*.pkl
+!models/spotify_skip_predictor_xgb.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Allow DVC pointer files and configuration
+!*.dvc
+!.dvc/
+
+# Tutorials & Learning
+tutorials/
+
+# Agents & Tooling Directories
+.agents/
+agents/
+
+# Environment Variables, Secrets & Credentials
+.env
+*.env
+.env.*
+.secrets/
+*.pem
+*.key
+*.secret
+*credentials*
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Temporary files, logs & scratch
+scratch/
+*.log
+.cache*
+.spotify_cache
+catboost_info/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Internal Documents & Reports (Not to be pushed to GitHub)
+docs/reports/
+docs/setup/
+docs/system_docs/
+docs/ml/ML_PLAN.md
+
+docs/AI_HANDOFF.md
+docs/CHANGELOG.md
+docs/ROADMAP.md
