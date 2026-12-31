@@ -1,14 +1,14 @@
 {
-  "last_retrained_date": "2026-12-30",
-  "last_retrained_utc": "2026-12-30T01:31:43.567184+00:00",
+  "last_retrained_date": "2026-12-31",
+  "last_retrained_utc": "2026-12-31T02:58:20.608709+00:00",
   "status": "SUCCESS",
-  "records_evaluated": 133177,
-  "train_records": 113201,
+  "records_evaluated": 133178,
+  "train_records": 113202,
   "val_records": 19976,
   "train_roc_auc": 0.9293,
   "roc_auc": 0.7399,
-  "best_threshold": 0.9685,
-  "precision": 0.8,
-  "recall": 0.0854,
-  "model_size_kb": 248.02
+  "best_threshold": 0.9681,
+  "precision": 0.8025,
+  "recall": 0.0868,
+  "model_size_kb": 248.15
 }
